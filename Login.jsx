@@ -1,6 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
-import { signInWithEmailAndPassword } from "firebase/auth";
-import { auth } from "./firebase";
+import { signInWithEmailAndPassword, auth } from "./fb";
 import logoImg from "./decapus-logo.png";
 
 const C = {

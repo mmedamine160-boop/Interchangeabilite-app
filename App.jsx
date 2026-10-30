@@ -1,7 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
-import { doc, getDoc, onSnapshot, setDoc } from "firebase/firestore";
-import { onAuthStateChanged, signOut } from "firebase/auth";
-import { db, auth } from "./firebase";
+import { doc, getDoc, onSnapshot, setDoc, onAuthStateChanged, signOut, db, auth } from "./fb";
 import ReportModal from "./Report";
 import Login from "./Login";
 
