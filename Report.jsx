@@ -5,17 +5,17 @@ import jsPDF from "jspdf";
 import autoTable from "jspdf-autotable";
 
 const C = {
-  bg: "#12161A",
-  panel: "#1B2127",
-  border: "#2A323A",
-  text: "#E8E6E1",
-  textDim: "#8B9299",
-  amber: "#F2A93B",
-  amberDim: "#5C4620",
-  teal: "#3FA796",
-  tealDim: "#1B3934",
+  bg: "#0B1220",
+  panel: "#131D33",
+  border: "#25324F",
+  text: "#E8EDF7",
+  textDim: "#8D9BB8",
+  amber: "#F6AD55",
+  amberDim: "#4A3817",
+  teal: "#4FD39A",
+  tealDim: "#12382B",
 };
-const CHART_COLORS = ["#F2A93B", "#3FA796", "#E5484D", "#8B9299", "#C58B4A", "#4A90A4"];
+const CHART_COLORS = ["#F6AD55", "#4FD39A", "#F0616B", "#8D9BB8", "#C58B4A", "#5BA8D6"];
 
 function startOfDay(d) {
   const x = new Date(d);
